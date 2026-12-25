@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/static/:file", "destination": "/:file" },
+    { "source": "/api/:path*", "destination": "https://sumiaya-bangladial.hf.space/api/:path*" }
+  ]
+}

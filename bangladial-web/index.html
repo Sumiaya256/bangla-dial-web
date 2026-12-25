@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BanglaDial: understand Bangla, English and Banglish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wdth,wght@75..125,400..800&family=Noto+Sans+Bengali:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="cloth">
+  <div class="wrap">
+    <div class="top">
+      <span class="brand">BanglaDial <span lang="bn">বাংলাডায়াল</span></span>
+      <span id="status" class="status" role="status">Connecting…</span>
+    </div>
+    <h1>Say it your way. See what it means, word by word.</h1>
+
+    <form id="form">
+      <label for="text" class="sr">Your sentence</label>
+      <textarea id="text" rows="2" maxlength="500" placeholder="আমি নতুন এনআইডি কার্ডের জন্য আবেদন করতে চাই"></textarea>
+      <div class="controls">
+        <div class="langs" role="radiogroup" aria-label="Language">
+          <label><input type="radio" name="lang" value="auto" checked><span>Auto</span></label>
+          <label><input type="radio" name="lang" value="bn"><span lang="bn">বাংলা</span></label>
+          <label><input type="radio" name="lang" value="en"><span>English</span></label>
+          <label><input type="radio" name="lang" value="bl"><span>Banglish</span></label>
+        </div>
+        <label class="check"><input type="checkbox" id="compare"> Compare all models</label>
+        <button id="go" type="submit">Analyze</button>
+      </div>
+    </form>
+    <div id="examples" class="examples" aria-label="Try an example"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <section id="intro">
+    <h2>How a sentence is tagged</h2>
+    <p>Each word gets a tag. <b>B-</b> begins a detail, <b>I-</b> continues it, and <b>O</b> is everything else.</p>
+    <div class="gloss" id="sample"></div>
+    <p class="note">A hand-made illustration. Analyze a sentence to see your models' tags.</p>
+  </section>
+
+  <section id="result" hidden aria-live="polite">
+    <div id="runs"></div>
+    <article id="answerbox" class="answer" hidden>
+      <h2>AI answer</h2>
+      <p id="answer"></p>
+    </article>
+  </section>
+
+  <section id="chat" hidden>
+    <div class="chathead"><h2>This conversation</h2><button type="button" id="reset">Start over</button></div>
+    <ol id="history"></ol>
+  </section>
+</main>
+
+<footer class="wrap">Trained on BanglaTOD. The tags and intents are predictions and can be wrong. AI answers come from an outside service, so do not type private information.</footer>
+<script src="static/app.js"></script>
+</body>
+</html>
