@@ -10,7 +10,9 @@ tri-lingual dialogue dataset.
 **[Paper (arXiv:2610.18060)](https://arxiv.org/abs/2610.18060)** ·
 **[Dataset on Hugging Face](https://huggingface.co/datasets/afri7here/BanglaTOD)**
 
-![BanglaDial home page](images/app-home.png)
+## BanglaDial Homepage
+
+![BanglaDial Home Page](./images/app-home.png)
 
 ## What it does
 
