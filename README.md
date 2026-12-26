@@ -96,7 +96,6 @@ language versions with `tokens` and `slots`, a state update and the accumulated 
 
 ## Results
 
-![Test results by model and language](images/results.png)
 
 Test set, mean over 3 seeds:
 
