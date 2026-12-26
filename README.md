@@ -13,13 +13,44 @@ tri-lingual dialogue dataset.
 ## BanglaDial Homepage
 
 ![BanglaDial Homepage](BanglaDial-readme/images/app-home.png)
-## What it does
+## What It Does
 
-- Predicts one of **64 intents** and the service domain
-- Tags every word with `B-`, `I-` or `O`, and lists the extracted details
-- Accepts Bangla script, English and Banglish (Bangla in Latin letters)
-- Uses earlier turns of the conversation as context
-- Gives AI answers through a Gemini (OpenAI-compatible) API
+BanglaDial understands user queries written in **Bangla, English, or Banglish**. Whether someone is asking about an NID card, a money transfer, or a doctor, BanglaDial processes the sentence and returns structured Natural Language Understanding (NLU) results.
+
+### Output Overview
+
+| Output | Description | Example |
+|---|---|---|
+| **Intent** | Identifies what the user wants from 64 supported intents. | `nid_card_services` |
+| **Domain** | Identifies the service area associated with the intent. | `government service` |
+| **BIO Tags** | Assigns a label to each word using the BIO tagging scheme. | `B-service`, `I-service`, `O` |
+| **Details (Slots)** | Extracts relevant information by grouping tagged words into values. | `service: নতুন এনআইডি কার্ড` |
+| **Confidence** | Shows how confident the model is in its intent prediction and individual token tags. | Displayed as percentages |
+| **AI Answer** | Generates a short response in the user's language and script. | Relevant steps to follow |
+
+### Key Features
+
+- **Multilingual Input:** Supports Bangla, English, and Banglish queries.
+- **Automatic Language Detection:** Detects the input language automatically, with an option for manual language selection.
+- **Context-Aware Conversations:** Maintains conversation history so follow-up questions can build on previous turns when AI-generated answers are enabled.
+- **Top-3 Intent Predictions:** Displays the three most likely intent predictions.
+- **BIO Tag Visualization:** Displays token-level BIO tags and allows users to copy them.
+- **Model Comparison:** Compares all loaded models using the same input sentence.
+- **Confidence Scores:** Provides confidence percentages for intent predictions and token-level tagging.
+
+### Supported Domains
+
+BanglaDial covers **9 service domains**:
+
+1. Education
+2. Government Services
+3. Healthcare
+4. Mobile Financial Services
+5. E-commerce
+6. Restaurants
+7. Tourism
+8. Travel
+9. Hotels
 
 ### Example annotation from the dataset
 
